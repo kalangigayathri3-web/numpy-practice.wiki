@@ -1,0 +1,3 @@
+Welcome to the numpy-practice wiki!
+# this is my first content say hello how are you .....
+
